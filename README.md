@@ -60,3 +60,7 @@ The tests cover combat, AI behavior, modifiers, round progression, and keyboard/
 An unofficial Danganronpa fan game made as an AI capability experiment. Game code was produced with GPT-6 Astra; character sprites and island scenery were generated with the built-in image-generation tool. Danganronpa and its characters belong to their respective rights holders. This project is not affiliated with or endorsed by them.
 
 The bundled Anton typeface is distributed under the [SIL Open Font License](assets/Anton-OFL.txt).
+
+## Licence
+
+The game code is under the [MIT licence](LICENSE). Danganronpa and its characters belong to their owners, and the Anton typeface keeps its own licence.
